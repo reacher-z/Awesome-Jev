@@ -81,6 +81,10 @@
       "date": "2026-10-15",
       "first_submitted": "2026-10-15",
       "url": "https://arxiv.org/abs/2610.21614v1",
+      "artifacts": {
+        "code": "https://github.com/QwenAudio/Qwen-Audio-Jev",
+        "model": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev"
+      },
       "theme": "architectures",
       "en": "An independent Jev-style decision head on Qwen-Audio-3.1-ASR-Flash-Next gives Choice, Noul and Score readouts over audio, reporting 84.06% on MMSU, a 6.50% speaker-verification equal error rate and about 20× faster inference than its own base model.",
       "zh": "在 Qwen-Audio-3.1-ASR-Flash-Next 上加入独立实现的 Jev 式决策头，对音频给出 Choice、Noul 与 Score 读出；报告 MMSU 准确率 84.06%、说话人验证等错误率 6.50%，推理速度约为其基础模型的 20 倍。"
