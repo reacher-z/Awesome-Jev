@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 196" width="400" height="196" role="img" aria-labelledby="chart-title chart-desc" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13">
-<title id="chart-title">每周首次提交到 arXiv 的论文数（按主题）</title><desc id="chart-desc">按 arXiv 首次提交的 ISO 周统计本目录 118 篇论文，按主题堆叠：2026-W38：1；2026-W39：29；2026-W40：36；2026-W41：22；2026-W42：30。</desc>
+<title id="chart-title">每周首次提交到 arXiv 的论文数（按主题）</title><desc id="chart-desc">按 arXiv 首次提交的 ISO 周统计本目录 119 篇论文，按主题堆叠：2026-W38：1；2026-W39：29；2026-W40：36；2026-W41：22；2026-W42：31。</desc>
 <rect x="0" y="5" width="10" height="10" rx="2" fill="#2a78d6"/><text x="15" y="15" fill="#111827">评测</text>
 <rect x="134" y="5" width="10" height="10" rx="2" fill="#eb6834"/><text x="149" y="15" fill="#111827">校准</text>
 <rect x="268" y="5" width="10" height="10" rx="2" fill="#1baf7a"/><text x="283" y="15" fill="#111827">评判</text>
@@ -40,8 +40,8 @@
 <rect x="351" y="136.22" width="24" height="8.89" fill="#eb6834"><title>2026-W42 (10/12–18) · 校准：4</title></rect>
 <rect x="351" y="117.17" width="24" height="17.06" fill="#1baf7a"><title>2026-W42 (10/12–18) · 评判：7</title></rect>
 <rect x="351" y="98.11" width="24" height="17.06" fill="#eda100"><title>2026-W42 (10/12–18) · 鲁棒性：7</title></rect>
-<rect x="351" y="79.06" width="24" height="17.06" fill="#e87ba4"><title>2026-W42 (10/12–18) · 架构：7</title></rect>
-<path d="M351 77.06V77.06Q351 76.33 351.72 76.33H374.28Q375 76.33 375 77.06V77.06Z" fill="#008300"><title>2026-W42 (10/12–18) · 应用：1</title></path>
-<text x="363" y="70.33" text-anchor="middle" font-weight="600" fill="#111827">30</text>
+<rect x="351" y="76.33" width="24" height="19.78" fill="#e87ba4"><title>2026-W42 (10/12–18) · 架构：8</title></rect>
+<path d="M351 74.33V74.33Q351 73.61 351.72 73.61H374.28Q375 73.61 375 74.33V74.33Z" fill="#008300"><title>2026-W42 (10/12–18) · 应用：1</title></path>
+<text x="363" y="67.61" text-anchor="middle" font-weight="600" fill="#111827">31</text>
 <text x="363" y="176" text-anchor="middle" fill="#111827">W42</text><text x="363" y="192" text-anchor="middle" font-size="12" fill="#4b5563">10/12</text>
 </svg>

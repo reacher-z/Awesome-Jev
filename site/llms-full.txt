@@ -202,6 +202,14 @@ In ten prepared scientific cases, the authors separate semantic selections, comp
 
 Primary source: https://arxiv.org/abs/2609.24965v3
 
+## LEV: Thinking Fast and Deep with Looped Decision Models
+
+Papers · Song, Yan, Zhang & Sun · 2026-10-14 · v1
+
+Adapts looped pretrained LMs into typed decision models with a shared pointer head across depths 1–4. On 231 public JevBench tasks (fp32), Lev-2.6B improves from 63.2% at depth 1 to 76.2% at depth 4, and an offline agreement stopper saves 15%–24% compute; Lev-2.6B did not pass G3 on locked LevBench in its three study seeds, and sub-50 ms timing uses bf16 batch-1 kernels.
+
+Primary source: https://arxiv.org/abs/2610.20951v1
+
 ## Prune the Summary, Not the History: Source-Judged Compaction for Long-Horizon Agents
 
 Papers · Min & Chen · 2026-10-14 · v1

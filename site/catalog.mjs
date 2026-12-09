@@ -905,6 +905,23 @@ const resources = [
   },
   {
     "category": "Papers",
+    "title": "LEV: Thinking Fast and Deep with Looped Decision Models",
+    "by": "Song, Yan, Zhang & Sun · 2026-10-14 · v1",
+    "date": "2026-10-14",
+    "first_submitted": "2026-10-14",
+    "url": "https://arxiv.org/abs/2610.20951v1",
+    "theme": "architectures",
+    "en": "Adapts looped pretrained LMs into typed decision models with a shared pointer head across depths 1–4. On 231 public JevBench tasks (fp32), Lev-2.6B improves from 63.2% at depth 1 to 76.2% at depth 4, and an offline agreement stopper saves 15%–24% compute; Lev-2.6B did not pass G3 on locked LevBench in its three study seeds, and sub-50 ms timing uses bf16 batch-1 kernels.",
+    "zh": "将预训练循环语言模型改造为带共享指针头的类型化决策模型，单检查点支持 1–4 步深度。在 231 项公开 JevBench 任务（fp32）上，Lev-2.6B 准确率由深度 1 的 63.2% 升至深度 4 的 76.2%，离线一致停止器可节省 15%–24% 计算；但 Lev-2.6B 在锁定 LevBench 的三个研究种子中均未通过 G3，且 50 ms 以下时延基于 bf16、批大小为 1 的内核测得。",
+    "artifacts": {
+      "code": "https://github.com/OpenLAIR/lev",
+      "page": "https://openlair.github.io/lev/",
+      "model": "https://huggingface.co/collections/songdj/lev",
+      "data": "https://huggingface.co/collections/songdj/lev"
+    }
+  },
+  {
+    "category": "Papers",
     "title": "Prune the Summary, Not the History: Source-Judged Compaction for Long-Horizon Agents",
     "by": "Min & Chen · 2026-10-14 · v1",
     "date": "2026-10-14",
