@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: >-
+  To cite the Awesome Jev collection itself, use this metadata. It does not
+  cite individual papers, models, or tools listed in the collection: cite those
+  from their own primary sources.
+type: dataset
+title: "Awesome Jev: Curated Jev and Typed Decision Model Papers, Models, Datasets, and Benchmarks"
+authors:
+  - name: "Awesome Jev"
+repository-code: "https://github.com/reacher-z/Awesome-Jev"
+url: "https://awesomejev.github.io/"
+license: MIT
+keywords:
+  - jev
+  - decision-models
+  - typed-decision-models
+  - system-one
+  - calibration
+  - awesome-list
