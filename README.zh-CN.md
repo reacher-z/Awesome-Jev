@@ -182,7 +182,7 @@ TypeSafe 的 Jev 接收状态与类型化问题，为应用代码返回决策和
 
 | 日&#8288;期&nbsp;·&nbsp;arXiv&nbsp;版&#8288;本 | 论文 | 主要发现 | 材料 |
 | :--- | :--- | :--- | :--- |
-| 2026-10-15<br>v1 | [Qwen-Audio-Jev: A Unified Interface for Audio Decisions](https://arxiv.org/abs/2610.21614v1)<br>Fang et al. | 在 Qwen-Audio-3.1-ASR-Flash-Next 上加入独立实现的 Jev 式决策头，对音频给出 Choice、Noul 与 Score 读出；报告 MMSU 准确率 84.06%、说话人验证等错误率 6.50%，推理速度约为其基础模型的 20 倍。 | — |
+| 2026-10-15<br>v1 | [Qwen-Audio-Jev: A Unified Interface for Audio Decisions](https://arxiv.org/abs/2610.21614v1)<br>Fang et al. | 在 Qwen-Audio-3.1-ASR-Flash-Next 上加入独立实现的 Jev 式决策头，对音频给出 Choice、Noul 与 Score 读出；报告 MMSU 准确率 84.06%、说话人验证等错误率 6.50%，推理速度约为其基础模型的 20 倍。 | [代码](https://github.com/QwenAudio/Qwen-Audio-Jev) · [权重](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev) |
 | 2026-10-14<br>v1 | [Prune the Summary, Not the History: Source-Judged Compaction for Long-Horizon Agents](https://arxiv.org/abs/2610.20927v1)<br>Min & Chen | 用 Jev 删除缺少来源支持的摘要条目；所报收益衡量两个基准上三次独立运行均成功的比例，但有用约束可能被删去，有来源的错误也可能保留。 | [代码](https://github.com/GuanghuiMin/sjc) · 需另行配置基准环境和模型 API，本项目未运行。 |
 | 2026-10-14<br>v1 | [Verdict: Encode Once, Decide Many](https://arxiv.org/abs/2610.20778v1)<br>Chouhan & Perry | 一次编码共享状态，回答多个类型化问题；不变性要求保留的状态 token 一致，教师模型标签、适应性测试过程及 BoolQ 训练不稳定限制了所报收益的解读。 | [代码](https://github.com/LEC-AI/verdict) · 提供代码与已保存结果，未发布训练后的检查点。 |
 | 2026-10-13<br>v3<br>首次提交<br>2026-10-01 | [LLM-as-Jev: LLMs Are Already Jev-Style Decision Models -- When and How to Fine-Tune Them](https://arxiv.org/abs/2610.02076v3)<br>Li & Wagle | 比较冻结 Qwen 的决策读出、带 KL 锚定的可选微调与限预算推理；所报收益依赖骨干规模和路由任务，并不揭示托管 Jev 内部实现。 | — |
